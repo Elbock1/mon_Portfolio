@@ -41,7 +41,7 @@
           </h1>
 
           <p class="hero-desc reveal-hero">
-            Élève-ingénieur en 2e année à l'<strong>ENSIL-ENSCI</strong>. Je conçois des systèmes électroniques et logiciels embarqués de bout en bout, du VHDL sur FPGA jusqu'au C/C++ temps réel.
+            Élève-ingénieur en 2e année à l'<strong>ENSIL-ENSCI</strong>. Je me spécialise en électronique et systèmes embarqués, avec une approche pratique allant de la carte électronique au code bas niveau.
           </p>
 
           <div class="hero-bottom-row reveal-hero">
@@ -99,10 +99,10 @@
           </div>
           <div class="about-text">
             <p>
-              Formé au développement embarqué en <strong>C/C++</strong> et à la conception numérique en <strong>VHDL sur FPGA</strong> à l'ENSIL-ENSCI (Limoges), j'ai mené des projets complets alliant électronique analogique/numérique, routage de cartes et programmation bas niveau.
+              Étudiant en électronique et télécommunications à l'ENSIL-ENSCI (Limoges), je développe mes compétences à travers des projets concrets mêlant <strong>électronique analogique/numérique</strong>, <strong>conception FPGA (VHDL)</strong> et <strong>programmation embarquée (C/C++)</strong>.
             </p>
             <p>
-              Attiré par les architectures de calcul performantes et sobres en énergie, je recherche un <strong>stage ingénieur de 4 à 5 mois dès le 12 avril 2027</strong>.
+              Curieux et motivé par les défis techniques de l'embarqué et des systèmes connectés, je suis à la recherche d'un <strong>stage ingénieur de 4 à 5 mois à partir du 12 avril 2027</strong> pour mettre en pratique mes acquis et continuer à apprendre en équipe.
             </p>
           </div>
         </div>
@@ -123,7 +123,7 @@
               <span class="card-pill">VHDL • Vivado • Basys 3</span>
             </div>
             <h3>Systèmes numériques sur FPGA Basys 3</h3>
-            <p>Conception et synthèse de circuits numériques en VHDL ; réalisation d'un générateur de basses fréquences, d'une interface série RS232 et d'un affichage VGA (image stockée en ROM).</p>
+            <p>Architecture RTL, machines à états et gestion de la synchronisation d'horloge pour un générateur BF, une liaison série RS232 et un contrôleur d'affichage VGA avec mémoire ROM.</p>
           </article>
 
           <!-- Projet 2 -->
@@ -133,7 +133,7 @@
               <span class="card-pill">C / C++ • Temps réel</span>
             </div>
             <h3>Machine à dessin CNC</h3>
-            <p>Programmation embarquée pour la commande des moteurs, le calcul de trajectoire et la gestion des interruptions temps réel. Analyse des latences et vérification de la répétabilité du tracé.</p>
+            <p>Développement du firmware embarqué : interpolation de trajectoires, commande des moteurs pas-à-pas par interruptions matérielles et optimisation des latences pour garantir la répétabilité.</p>
           </article>
 
           <!-- Projet 3 -->
@@ -143,7 +143,7 @@
               <span class="card-pill pill-lime">OpenCV • YOLO • En cours</span>
             </div>
             <h3>Bras robotisé multimodal</h3>
-            <p>Intégration de capteurs (caméras, suivi de gestes) et développement de l'interface de commande sur plateforme embarquée avec vision par ordinateur (97 % de précision).</p>
+            <p>Architecture logicielle de pilotage d'un Dobot Magician : interface web Flask, vision par ordinateur (détection d'objets et suivi de gestes via MediaPipe) et contrôle temps réel.</p>
           </article>
 
           <!-- Projet 4 -->
@@ -153,16 +153,17 @@
               <span class="card-pill">PCB • Oscilloscope • GBF</span>
             </div>
             <h3>Carte émetteur-récepteur infrarouge</h3>
-            <p>Schéma électronique, routage PCB et validation expérimentale sur banc d'essai. Mesure de la qualité du signal et détection d'anomalies de transmission.</p>
+            <p>Conception complète du schéma, routage PCB double couche et phase de débogage sur banc de test (oscilloscope, GBF) : caractérisation du signal, filtrage du bruit et validation de la portée.</p>
           </article>
 
+          <!-- Projet 5 -->
           <article class="project-card reveal-up">
             <div class="card-top">
               <span class="card-num">05</span>
               <span class="card-pill">LabVIEW • TCP/IP</span>
             </div>
             <h3>Bataille navale en réseau</h3>
-            <p>Jeu à deux joueurs développé sous LabVIEW, avec communication par TCP/IP.</p>
+            <p>Application client-serveur sous LabVIEW : architecture de communication asynchrone par sockets TCP/IP, conception d'un protocole d'échange de trames et synchronisation de l'interface.</p>
           </article>
 
         </div>
@@ -258,38 +259,43 @@
   <dialog id="d-1" data-lenis-prevent>
     <button type="button" class="close" aria-label="Fermer">×</button>
     <h3>Systèmes numériques sur FPGA Basys 3</h3>
-    <h4>Objectif</h4><p>Concevoir et synthétiser des circuits numériques en VHDL.</p>
-    <h4>Réalisation</h4><p>Générateur de basses fréquences, interface série RS232 et affichage VGA d’une image stockée en ROM.</p>
-    <h4>Outils</h4><p>VHDL, Vivado, carte Basys 3</p>
+    <h4>Objectif</h4><p>Concevoir, simuler et synthétiser des blocs numériques matériels en VHDL sur carte FPGA.</p>
+    <h4>Réalisation technique</h4><p>Développement de machines à états finis (FSM), diviseurs de fréquence et gestion des contraintes temporelles pour trois modules : un générateur de basses fréquences (GBF), un contrôleur UART/RS232 et un contrôleur vidéo VGA affichant une image stockée en mémoire ROM interne.</p>
+    <h4>Outils & Méthodes</h4><p>VHDL, Vivado (simulation comportementale & post-synthèse), carte Basys 3 (Xilinx Artix-7)</p>
   </dialog>
+
   <dialog id="d-2" data-lenis-prevent>
     <button type="button" class="close" aria-label="Fermer">×</button>
     <h3>Machine à dessin CNC</h3>
-    <h4>Objectif</h4><p>Piloter une machine à dessiner par un programme embarqué.</p>
-    <h4>Réalisation</h4><p>Commande des moteurs, calcul de trajectoire, gestion des interruptions, analyse des latences et vérification de la répétabilité du tracé.</p>
-    <h4>Outils</h4><p>C / C++</p>
+    <h4>Objectif</h4><p>Assurer le pilotage précis et fluide d'une machine à dessiner via un programme embarqué bas niveau.</p>
+    <h4>Réalisation technique</h4><p>Implémentation des algorithmes de calcul de trajectoire, pilotage synchronisé des moteurs via les timers et interruptions matérielles pour respecter le temps réel. Mesure des temps de réponse (latences) et validation de la précision et de la répétabilité mécanique du tracé.</p>
+    <h4>Outils & Méthodes</h4><p>C / C++, programmation bas niveau, gestion des interruptions, débogage temps réel</p>
   </dialog>
+
   <dialog id="d-3" data-lenis-prevent>
     <button type="button" class="close" aria-label="Fermer">×</button>
     <h3>Bras robotisé multimodal</h3>
-    <h4>Objectif</h4><p>Piloter un Dobot Magician par texte, voix, gestes et vision (projet d’équipe, en cours).</p>
-    <h4>Réalisation</h4><p>Interface web Flask, pilotage manuel et suivi de la main. Les commandes textuelles et vocales et la détection d’objets sont en développement.</p>
-    <h4>Outils</h4><p>Python, Flask, OpenCV, MediaPipe</p>
+    <h4>Objectif</h4><p>Développer une interface intuitive pour piloter un bras Dobot Magician par texte, voix, gestes et vision (projet d’équipe en cours).</p>
+    <h4>Réalisation technique</h4><p>Mise en place d'un serveur web Flask servant d'interface de commande. Intégration de la caméra avec OpenCV et MediaPipe pour le suivi de la main en temps réel. Les modules de reconnaissance d'objets (YOLO) et de commandes vocales/textuelles sont actuellement en cours d'intégration.</p>
+    <h4>Outils & Méthodes</h4><p>Python, Flask, OpenCV, MediaPipe, YOLO</p>
   </dialog>
+
   <dialog id="d-4" data-lenis-prevent>
     <button type="button" class="close" aria-label="Fermer">×</button>
     <h3>Carte émetteur-récepteur infrarouge</h3>
-    <h4>Objectif</h4><p>Réaliser et valider une liaison infrarouge.</p>
-    <h4>Réalisation</h4><p>Schéma électronique, routage PCB, essais sur banc, mesure de la qualité du signal et détection d’anomalies.</p>
-    <h4>Outils</h4><p>Oscilloscope, GBF</p>
+    <h4>Objectif</h4><p>Concevoir, router et valider expérimentalement une chaîne de transmission infrarouge complète.</p>
+    <h4>Réalisation technique</h4><p>Saisie du schéma électronique et routage du circuit imprimé (PCB) en respectant les règles d'intégrité du signal. Assemblage, puis campagne de mesures sur banc d'essai : observation des signaux modulés/démodulés à l'oscilloscope, analyse de la sensibilité au bruit ambiant et correction d'anomalies.</p>
+    <h4>Outils & Méthodes</h4><p>CAO électronique, routage PCB, Oscilloscope, GBF, Multimètre</p>
   </dialog>
+
   <dialog id="d-5" data-lenis-prevent>
     <button type="button" class="close" aria-label="Fermer">×</button>
     <h3>Bataille navale en réseau</h3>
-    <h4>Objectif</h4><p>Jouer à deux à distance.</p>
-    <h4>Réalisation</h4><p>Programmation du jeu et échange des coups entre les deux postes par le réseau.</p>
-    <h4>Outils</h4><p>LabVIEW, TCP/IP</p>
+    <h4>Objectif</h4><p>Concevoir une application multijoueur fonctionnant à distance entre deux postes distincts.</p>
+    <h4>Réalisation technique</h4><p>Développement de l'architecture client-serveur sous LabVIEW. Définition d'un protocole d'échange de messages via sockets TCP/IP pour transmettre les coordonnées des tirs et les états de jeu, avec gestion des erreurs de connexion et mise à jour dynamique de l'interface graphique (IHM).</p>
+    <h4>Outils & Méthodes</h4><p>LabVIEW, protocole TCP/IP, programmation événementielle</p>
   </dialog>
+
   <dialog id="d-contact" data-lenis-prevent>
     <button type="button" class="close" aria-label="Fermer">×</button>
     <h3>Me contacter</h3>
@@ -304,5 +310,8 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="script.js"></script>
+
+  <!-- Suivi des visites sans cookies (remplace "ton-pseudo" par le nom de ton compte GoatCounter) -->
+  <script data-goatcounter="https://ton-pseudo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

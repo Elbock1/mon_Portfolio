@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daniel BOKO — Élève-ingénieur Électronique & Embarqué</title>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Curseur personnalisé -->
+  <div class="cursor"></div>
+
+  <!-- Navigation épurée -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Daniel.B</a>
+      
+      <nav class="nav-links">
+        <a href="#apropos">À propos <span class="arrow-down">↓</span></a>
+        <a href="#projets">Projets <span class="arrow-down">↓</span></a>
+        <a href="#parcours">Parcours <span class="arrow-down">↓</span></a>
+        <a href="#competences">Compétences <span class="arrow-down">↓</span></a>
+      </nav>
+
+      <a href="#contact" class="nav-contact">Contact <span class="arrow-down">↓</span></a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Hero inspirée de votre maquette -->
+    <section class="hero">
+      <div class="container hero-grid">
+        
+        <!-- Colonne Gauche : Identité & CTA -->
+        <div class="hero-left">
+          <h1 class="hero-name">
+            <span class="line"><span>Daniel</span></span>
+            <span class="line"><span>BOKO</span></span>
+          </h1>
+
+          <p class="hero-desc reveal-hero">
+            Élève-ingénieur en 2e année à l'<strong>ENSIL-ENSCI</strong>. Je conçois des systèmes électroniques et logiciels embarqués de bout en bout, du VHDL sur FPGA jusqu'au C/C++ temps réel.
+          </p>
+
+          <div class="hero-bottom-row reveal-hero">
+            <button type="button" class="pill-cta magnetic" data-open="d-contact">
+              <span>Me contacter</span>
+              <span class="circle-arrow">→</span>
+            </button>
+
+            <div class="availability-info">
+              <div class="mini-badges">
+                <span class="mini-chip">FPGA</span>
+                <span class="mini-chip">C++</span>
+                <span class="mini-chip">PCB</span>
+              </div>
+              <div class="availability-text">
+                <div class="status-line">
+                  <span class="green-dot"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonne Droite : Photo circulaire + Orbites + Badges flottants -->
+        <div class="hero-right reveal-hero">
+          <div class="orbit-wrapper">
+            <!-- Cercles d'orbite en pointillés -->
+            <div class="orbit-ring ring-outer"></div>
+            <div class="orbit-ring ring-inner"></div>
+
+            <!-- Photo de profil (remplacez src par votre vraie photo) -->
+            <div class="profile-circle">
+              <img src="votre-photo.jpg" alt="Daniel BOKO" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="photo-fallback">DB</div>
+            </div>
+
+            <!-- 4 Badges flottants autour du cercle -->
+            <div class="floating-tag tag-1">Elève-ingénieur</div>
+            <div class="floating-tag tag-2">Entrepreneur</div>
+            <div class="floating-tag tag-3">GOAT</div>
+            <div class="floating-tag tag-4">Visionnaire</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section À propos rapide -->
+    <section id="apropos" class="section border-top">
+      <div class="container">
+        <div class="about-grid reveal-up">
+          <div>
+            <span class="section-label">01 / PROFIL</span>
+            <h2 class="section-title">Du matériel au logiciel embarqué.</h2>
+          </div>
+          <div class="about-text">
+            <p>
+              Formé au développement embarqué en <strong>C/C++</strong> et à la conception numérique en <strong>VHDL sur FPGA</strong> à l'ENSIL-ENSCI (Limoges), j'ai mené des projets complets alliant électronique analogique/numérique, routage de cartes et programmation bas niveau.
+            </p>
+            <p>
+              Attiré par les architectures de calcul performantes et sobres en énergie, je recherche un <strong>stage ingénieur de 4 à 5 mois dès le 12 avril 2027</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Projets Techniques -->
+    <section id="projets" class="section border-top">
+      <div class="container">
+        <span class="section-label reveal-up">02 / RÉALISATIONS</span>
+        <h2 class="section-title reveal-up">Expériences techniques</h2>
+
+        <div class="projects-grid">
+          <!-- Projet 1 -->
+          <article class="project-card reveal-up">
+            <div class="card-top">
+              <span class="card-num">01</span>
+              <span class="card-pill">VHDL • Vivado • Basys 3</span>
+            </div>
+            <h3>Systèmes numériques sur FPGA Basys 3</h3>
+            <p>Conception et synthèse de circuits numériques en VHDL ; réalisation d'un générateur de basses fréquences, d'une interface série RS232 et d'un affichage VGA (image stockée en ROM).</p>
+          </article>
+
+          <!-- Projet 2 -->
+          <article class="project-card reveal-up">
+            <div class="card-top">
+              <span class="card-num">02</span>
+              <span class="card-pill">C / C++ • Temps réel</span>
+            </div>
+            <h3>Machine à dessin CNC</h3>
+            <p>Programmation embarquée pour la commande des moteurs, le calcul de trajectoire et la gestion des interruptions temps réel. Analyse des latences et vérification de la répétabilité du tracé.</p>
+          </article>
+
+          <!-- Projet 3 -->
+          <article class="project-card reveal-up">
+            <div class="card-top">
+              <span class="card-num">03</span>
+              <span class="card-pill pill-lime">OpenCV • YOLO • En cours</span>
+            </div>
+            <h3>Bras robotisé multimodal</h3>
+            <p>Intégration de capteurs (caméras, suivi de gestes) et développement de l'interface de commande sur plateforme embarquée avec vision par ordinateur (97 % de précision).</p>
+          </article>
+
+          <!-- Projet 4 -->
+          <article class="project-card reveal-up">
+            <div class="card-top">
+              <span class="card-num">04</span>
+              <span class="card-pill">PCB • Oscilloscope • GBF</span>
+            </div>
+            <h3>Carte émetteur-récepteur infrarouge</h3>
+            <p>Schéma électronique, routage PCB et validation expérimentale sur banc d'essai. Mesure de la qualité du signal et détection d'anomalies de transmission.</p>
+          </article>
+
+          <article class="project-card reveal-up">
+            <div class="card-top">
+              <span class="card-num">05</span>
+              <span class="card-pill">LabVIEW • TCP/IP</span>
+            </div>
+            <h3>Bataille navale en réseau</h3>
+            <p>Jeu à deux joueurs développé sous LabVIEW, avec communication par TCP/IP.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section border-top">
+      <div class="container">
+        <span class="section-label reveal-up">03 / SAVOIR-FAIRE</span>
+        <h2 class="section-title reveal-up">Compétences techniques</h2>
+
+        <div class="skills-grid">
+          <div class="skill-box reveal-up">
+            <h3>Langages</h3>
+            <div class="tags-wrap">
+              <span>C</span><span>C++</span><span>Python</span><span>VHDL</span>
+              <span>Assembleur</span><span>OpenCV</span><span>MATLAB</span><span>LabVIEW</span><span>SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal-up">
+            <h3>Plateformes & Outils</h3>
+            <div class="tags-wrap">
+              <span>FPGA Basys 3</span><span>STM32</span><span>ESP32</span><span>Arduino</span>
+              <span>Raspberry Pi</span><span>Vivado</span><span>ADS</span><span>Git</span><span>Linux</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal-up">
+            <h3>Protocoles & Bus</h3>
+            <div class="tags-wrap">
+              <span>I2C</span><span>SPI</span><span>UART</span><span>RS232</span><span>TCP/IP</span><span>Sockets</span>
+            </div>
+          </div>
+
+          <div class="skill-box reveal-up">
+            <h3>Électronique & Banc de test</h3>
+            <div class="tags-wrap">
+              <span>Analogique & Numérique</span><span>Machines à états</span><span>Routage PCB</span>
+              <span>Oscilloscope</span><span>GBF</span><span>Multimètre</span><span>Soudure</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Parcours -->
+    <section id="parcours" class="section border-top">
+      <div class="container">
+        <span class="section-label reveal-up">04 / CURSUS</span>
+        <h2 class="section-title reveal-up">Formation & Expériences</h2>
+
+        <div class="career-list">
+          <div class="career-row reveal-up">
+            <span class="career-year">2025 — 2027</span>
+            <div class="career-main">
+              <h3>ENSIL-ENSCI — Université de Limoges</h3>
+              <p>Cycle ingénieur Électronique et Télécommunications (2e année en cours)</p>
+            </div>
+          </div>
+
+          <div class="career-row reveal-up">
+            <span class="career-year">2026 (5 sem.)</span>
+            <div class="career-main">
+              <h3>Stage ouvrier — Plateforme Industrielle Courrier de Saint-Priest</h3>
+              <p>Rigueur, respect strict des procédures et travail en équipe.</p>
+            </div>
+          </div>
+
+          <div class="career-row reveal-up">
+            <span class="career-year">2025 (1 mois)</span>
+            <div class="career-main">
+              <h3>Stagiaire développement web — Centre Autonome de Perfectionnement (Bénin)</h3>
+              <p>Développement et intégration web.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section border-top contact-section">
+      <div class="container">
+        <h2 class="contact-title">Échangeons sur votre projet ou un stage.</h2>
+        <p class="contact-sub">Par e-mail, téléphone ou LinkedIn.</p>
+        <button type="button" class="pill-cta" data-open="d-contact"><span>Me contacter</span><span class="circle-arrow">→</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><span>© 2026 Daniel BOKO</span><a href="#">Haut de page ↑</a></div></footer>
+
+  <dialog id="d-1" data-lenis-prevent>
+    <button type="button" class="close" aria-label="Fermer">×</button>
+    <h3>Systèmes numériques sur FPGA Basys 3</h3>
+    <h4>Objectif</h4><p>Concevoir et synthétiser des circuits numériques en VHDL.</p>
+    <h4>Réalisation</h4><p>Générateur de basses fréquences, interface série RS232 et affichage VGA d’une image stockée en ROM.</p>
+    <h4>Outils</h4><p>VHDL, Vivado, carte Basys 3</p>
+  </dialog>
+  <dialog id="d-2" data-lenis-prevent>
+    <button type="button" class="close" aria-label="Fermer">×</button>
+    <h3>Machine à dessin CNC</h3>
+    <h4>Objectif</h4><p>Piloter une machine à dessiner par un programme embarqué.</p>
+    <h4>Réalisation</h4><p>Commande des moteurs, calcul de trajectoire, gestion des interruptions, analyse des latences et vérification de la répétabilité du tracé.</p>
+    <h4>Outils</h4><p>C / C++</p>
+  </dialog>
+  <dialog id="d-3" data-lenis-prevent>
+    <button type="button" class="close" aria-label="Fermer">×</button>
+    <h3>Bras robotisé multimodal</h3>
+    <h4>Objectif</h4><p>Piloter un Dobot Magician par texte, voix, gestes et vision (projet d’équipe, en cours).</p>
+    <h4>Réalisation</h4><p>Interface web Flask, pilotage manuel et suivi de la main. Les commandes textuelles et vocales et la détection d’objets sont en développement.</p>
+    <h4>Outils</h4><p>Python, Flask, OpenCV, MediaPipe</p>
+  </dialog>
+  <dialog id="d-4" data-lenis-prevent>
+    <button type="button" class="close" aria-label="Fermer">×</button>
+    <h3>Carte émetteur-récepteur infrarouge</h3>
+    <h4>Objectif</h4><p>Réaliser et valider une liaison infrarouge.</p>
+    <h4>Réalisation</h4><p>Schéma électronique, routage PCB, essais sur banc, mesure de la qualité du signal et détection d’anomalies.</p>
+    <h4>Outils</h4><p>Oscilloscope, GBF</p>
+  </dialog>
+  <dialog id="d-5" data-lenis-prevent>
+    <button type="button" class="close" aria-label="Fermer">×</button>
+    <h3>Bataille navale en réseau</h3>
+    <h4>Objectif</h4><p>Jouer à deux à distance.</p>
+    <h4>Réalisation</h4><p>Programmation du jeu et échange des coups entre les deux postes par le réseau.</p>
+    <h4>Outils</h4><p>LabVIEW, TCP/IP</p>
+  </dialog>
+  <dialog id="d-contact" data-lenis-prevent>
+    <button type="button" class="close" aria-label="Fermer">×</button>
+    <h3>Me contacter</h3>
+    <div class="contact-list">
+      <a id="c-mail">✉️ E-mail</a>
+      <a id="c-tel">📞 Téléphone</a>
+      <a id="c-in" target="_blank" rel="noopener">💼 LinkedIn</a>
+    </div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
